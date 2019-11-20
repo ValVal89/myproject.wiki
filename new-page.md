@@ -1,1 +1,1 @@
-new page!
+[link to google](google.com)new page!
