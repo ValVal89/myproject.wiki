@@ -1,5 +1,6 @@
 Welcome to the myproject wiki!
-# First wiki`![pug] 
-https://www.google.com/url?sa=i&source=images&cd=&ved=2ahUKEwizxtrx1fjlAhXMw8QBHdJHCy0QjRx6BAgBEAQ&url=https%3A%2F%2Fwww.akc.org%2Fdog-breeds%2Fpug%2F&psig=AOvVaw3BLz40PzAjVbyemb7SmZ6l&ust=1574335226521845
+# First wiki`!
+
+![image](https://user-images.githubusercontent.com/35768014/69235024-8d827a00-0ba1-11ea-8090-ca16f0921710.png)
 
 
